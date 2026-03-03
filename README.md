@@ -1,3 +1,4 @@
 # hello-world
 for practising github flow
-\nhi my name is amrit
+
+hi my name is amrit
